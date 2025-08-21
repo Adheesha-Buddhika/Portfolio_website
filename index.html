@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Adheesha Buddhika</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Portfolio</div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="home-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Hi, I'm <span>Adheesha Buddhika</span></h1>
+                    <h2>Undergaduate at University of Moratuwa</h2>
+                    <p>I am studying Information Technology & Management course at the Faculty of IT</p>
+                    <div class="skills">
+                        <div class="skill-tag">python</div>
+                        <div class="skill-tag">HTML</div>
+                        <div class="skill-tag">CSS</div>
+                        <div class="skill-tag">JavaScript</div>
+                    </div>
+                    <a href="#contact" class="btn">Contact</a>
+                </div>
+                <div class="hero-image">                    
+                        <img src="photo_2025-04-07_16-19-48.jpg" alt="Adheesha Buddhika">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog" class="blog-section">
+            <div class="container">
+                <h2 class="section-title">My Blog Post</h2>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="5_Smart_Ways_to_Manage_Content_for_Multiple_Websites.png" alt="Blog Post">
+                    </div>
+                    <div class="blog-content">                  
+                        <p class="blog-excerpt">Welcome to my blog, where I share my ideas, experiences, and personal growth journey.</p>
+                        <a href="https://medium.com/@buddika0011" target="_blank" class="btn">Read on Medium</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's work together</h3>
+                        <p>Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>buddika0011@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>0724402240</span>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/Adheesha-Buddhika"><i class="fab fa-github"></i></a>
+                            <a href="https://lk.linkedin.com/in/adheesha-weerakoon-b96336370"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://x.com/_adheesha_?s=11"><i class="fab fa-twitter"></i></a>                            
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Adheesha Buddhika. All rights reserved. | Built with using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
